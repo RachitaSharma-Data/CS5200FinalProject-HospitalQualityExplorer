@@ -2,7 +2,23 @@
  
 A Flask app for exploring the CMS Hospital Quality database. The schema is
 `hospital_3nf`, built from `Project_1.sql`.
- 
+
+## Features
+
+Hospital Quality Explorer provides a web interface for exploring and managing CMS hospital quality data across 5,428 hospitals.
+
+- **Hospital Search:** Search by hospital name, city, or ZIP code and filter by state.
+- **Sorting and Pagination:** Sort hospitals by overall rating or reported measure counts across the full dataset, with 50 hospitals per page.
+- **Hospital Details:** View hospital information, quality measurements, and category-specific results.
+- **Analytics:** Explore five analytical sections covering measure counts, hospital ratings, HVBP scores, national comparisons, and HCAHPS star ratings.
+- **CRUD Operations:** Create, read, update, and delete temporary hospitals, quality groups, and measure results.
+- **Data Protection:** Restrict write operations to test hospitals with IDs beginning with `TEST_`, protecting the original CMS data.
+
+## Contributors
+
+- **Rachita Sharma:** Initial Flask application, routes, HTML templates, hospital pages, and category-validation triggers.
+- **Prathyusha Sodabathula:** PostgreSQL schema and data import, SQL functions and validation, Flask search and sorting improvements, analytics corrections, CRUD safeguards, and testing.
+
 ## Requirements
  
 - Python 3.9+ (https://www.python.org/downloads/)
